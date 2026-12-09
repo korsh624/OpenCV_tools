@@ -2,7 +2,7 @@ import cv2
 import os
 
 
-VIDEO_PATH = "ex/Pins.mp4"      # исходное видео
+VIDEO_PATH = "ex/video.mp4"      # исходное видео
 OUTPUT_DIR = "ex/frames"         # папка для кадров
 
 SAVE_FPS = 2                # сколько кадров в секунду сохранять

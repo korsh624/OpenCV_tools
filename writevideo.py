@@ -25,7 +25,7 @@ fourcc = cv2.VideoWriter_fourcc(*'mp4v')
 
 # Создание объекта записи видео
 out = cv2.VideoWriter(
-    'video.mp4', fourcc, fps, (width, height)
+    'ex/video.mp4', fourcc, fps, (width, height)
 )
 
 if not out.isOpened():

@@ -6,7 +6,7 @@ import cv2
 model = YOLO("ex/best.pt")
 
 # 0 — первая веб-камера
-cap = cv2.VideoCapture('ex/Pins.mp4')
+cap = cv2.VideoCapture(0)
 # cap = cv2.VideoCapture(0)
 
 if not cap.isOpened():
